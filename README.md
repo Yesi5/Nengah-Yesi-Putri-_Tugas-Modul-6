@@ -1,2 +1,2 @@
-# Nengah Yesi Putri_Tugas-Modul-6
+# Nengah Yesi Putri_Tugas Modul 6
 Tugas Vinix - Landing Page
